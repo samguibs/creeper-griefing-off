@@ -29,6 +29,9 @@ displayURL="https://modrinth.com/mod/creeper-griefing-off"
 # The mod icon file
 iconFile="creeper_griefing_off.png"
 
+# The mod logo file
+logoFile="creeper_griefing_off.png"
+
 # Credits for the mod
 credits="samguibs"
 
