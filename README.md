@@ -10,6 +10,10 @@ A Minecraft mod that prevents creepers from destroying blocks while preserving e
 * Minecraft 26.2
 * Minecraft 26.3
 
+### Forge
+
+* Minecraft 1.20.1
+
 ## Installation
 
 Install the version that matches your Minecraft version and mod loader, then place the `.jar` file in your `mods` folder.
