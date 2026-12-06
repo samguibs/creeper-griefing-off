@@ -1,4 +1,4 @@
-# Creeper Griefing Off
+﻿# Creeper Griefing Off
 
 A Minecraft mod that prevents creepers from destroying blocks while preserving explosion damage and knockback.
 
@@ -9,6 +9,10 @@ A Minecraft mod that prevents creepers from destroying blocks while preserving e
 * Minecraft 26.1.x (26.1, 26.1.1, 26.1.2)
 * Minecraft 26.2
 * Minecraft 26.3
+
+### Forge
+
+* Minecraft 1.20.1
 
 ## Installation
 
