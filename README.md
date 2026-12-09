@@ -1,10 +1,17 @@
-﻿# Creeper Griefing Off
+# Creeper Griefing Off
 
 A Minecraft mod that prevents creepers from destroying blocks while preserving explosion damage and knockback.
 
 ## Supported Versions
 
-### Fabric / NeoForge
+### Fabric
+
+* Minecraft 26.1.x (26.1, 26.1.1, 26.1.2)
+* Minecraft 26.2
+* Minecraft 26.3
+* Minecraft 26.4
+
+### NeoForge
 
 * Minecraft 26.1.x (26.1, 26.1.1, 26.1.2)
 * Minecraft 26.2
